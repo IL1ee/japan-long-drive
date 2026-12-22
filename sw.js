@@ -1,6 +1,6 @@
 // Keeps the whole game on the phone, so it opens fast and works without internet.
 // Change VERSION with every update: phones then fetch the new files together and use them at the next start.
-const VERSION = 'v4';
+const VERSION = 'v5';
 const APP = 'long-drive-' + VERSION, LIBS = 'long-drive-libs';
 const FILES = ['index.html', 'style.css', 'manifest.json', 'icon-180.png', 'icon-192.png', 'icon-512.png',
   ...['data', 'pixel', 'road', 'build', 'world', 'cars3d', 'person', 'audio', 'cinematic', 'places', 'game', 'app'].map(n => `js/${n}.js`)];
